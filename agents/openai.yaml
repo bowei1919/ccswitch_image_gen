@@ -1,0 +1,7 @@
+{
+  "interface": {
+    "display_name": "CCSwitch Image Generation",
+    "short_description": "Generate images through a configured CCSwitch relay",
+    "default_prompt": "Use $ccswitch-imagegen to generate an image through my configured relay."
+  }
+}
